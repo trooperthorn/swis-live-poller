@@ -401,7 +401,7 @@ def main():
 
     geocode_cache_path = Path(os.environ.get("GEOCODE_CACHE_PATH", DEFAULT_GEOCODE_CACHE_PATH))
     nominatim_user_agent = os.environ.get(
-        "NOMINATIM_USER_AGENT", "swis-live-poller/1.0 (contact: strife1012@gmail.com)"
+        "NOMINATIM_USER_AGENT", "swis-live-poller/1.0 (contact: trooperthorn@users.noreply.github.com)"
     )
 
     signal.signal(signal.SIGINT, _handle_signal)

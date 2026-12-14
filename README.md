@@ -70,7 +70,7 @@ needs **read-only, default rights only**:
 | `PUSH_URL` | yes (unless `--dry-run`) | | Full URL of the Cloudflare Pages Function ingest endpoint |
 | `PUSH_TOKEN` | yes (unless `--dry-run`) | | Bearer token the ingest endpoint expects in `Authorization: Bearer <token>` |
 | `GEOCODE_CACHE_PATH` | no | `geocode_cache.json` | Local file the City→coordinates cache is persisted to, so a restart does not re-geocode every city |
-| `NOMINATIM_USER_AGENT` | no | `swis-live-poller/1.0 (contact: strife1012@gmail.com)` | Sent on every Nominatim request; Nominatim's usage policy requires a descriptive User-Agent with contact information |
+| `NOMINATIM_USER_AGENT` | no | `swis-live-poller/1.0 (contact: trooperthorn@users.noreply.github.com)` | Sent on every Nominatim request; Nominatim's usage policy requires a descriptive User-Agent with contact information |
 
 See `.env.example` for a template. Copy it to `.env` (gitignored) for local use, or set
 these directly in whatever process manager runs the poller.
